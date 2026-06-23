@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Opening Extraction Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f5f7fa; color: #222; }
+    h1 { color: #1a5276; }
+    .stats { display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0; }
+    .stat { background: white; padding: 16px 24px; border-radius: 8px; box-shadow: 0 1px 4px #0002; }
+    .stat b { font-size: 1.6em; display: block; }
+    .legend span { margin-right: 16px; }
+    .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 16px; border-radius: 8px; box-shadow: 0 1px 4px #0002; }
+    .card img { width: 100%; border: 1px solid #ddd; border-radius: 4px; }
+    a { color: #1a5276; }
+  </style>
+</head>
+<body>
+  <h1>Floor Slab Opening Extraction Report</h1>
+  <p>Auto-generated from construction PDFs. Green = ceiling, blue = wall, red = over 25 kg.</p>
+
+  <div class="stats">
+    <div class="stat"><b>164</b>Total opening groups</div>
+    <div class="stat"><b>49</b>Printable (&le;25 kg)</div>
+    <div class="stat"><b>115</b>Excluded (&gt;25 kg)</div>
+    <div class="stat"><b>1</b>Plan files</div>
+  </div>
+
+  <p class="legend">
+    <span><i class="dot" style="background:#1eb450"></i>Ceiling</span>
+    <span><i class="dot" style="background:#1e78dc"></i>Wall</span>
+    <span><i class="dot" style="background:#dc3232"></i>Over 25 kg</span>
+  </p>
+
+  <p><a href="openings_output.xlsx">Download Excel: openings_output.xlsx</a></p>
+
+  <h2>Plan visuals</h2>
+  <div class="grid">
+        <div class="card">
+          <h3>SP_U1_0003</h3>
+          <p>164 opening groups detected</p>
+          <img src="visuals/SP_U1_0003_openings.png" alt="SP_U1_0003">
+        </div></div>
+
+  <h2>Breakdown</h2>
+  <ul>
+    <li>By type: {'Ceiling': 30, 'Wall': 134}</li>
+    <li>With plan label: 161 / 164</li>
+  </ul>
+</body>
+</html>
