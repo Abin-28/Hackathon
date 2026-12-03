@@ -6,13 +6,11 @@ Welcome to my central hub for hackathon projects! This repository serves as an a
 
 Each hackathon project is organized into its own dedicated directory:
 
-*   **[Hackathon-1](./Hackathon-1)**: Riedel Bau — Floor Slab Opening Extractor
-
-## 🚀 Purpose
-
-*   **Archive**: Keeping track of my coding journey and rapid prototyping progress.
-*   **Showcase**: Sharing innovative solutions and MVPs (Minimum Viable Products) with peers and recruiters.
-*   **Resource**: Reusing boilerplate code or unique components developed during these events.
+| Project | Location | Summary |
+| --- | --- | --- |
+| Floor Slab Opening Extractor | [Hackathon - 1 [Cairo]](./Hackathon%20-%201%20%5BCairo%5D) | Extracts and visualizes floor-slab openings from construction PDFs. |
+| Table for Four | [Hackathon - 2 [Cairo]](./Hackathon%20-%202%20%5BCairo%5D) | Matches international and German students into balanced blind-lunch groups. |
+| WissensErbe – Challenge 3 | [Start-a-thon [Schweinfurt]](./Start-a-thon%20%5BSchweinfurt%5D) | Pitch and prototype materials for the WissensErbe challenge. |
 
 ## 🤝 Connect With Me
 
