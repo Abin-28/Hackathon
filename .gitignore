@@ -19,3 +19,6 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Extra files and directories
+1. Extra - Other code/
